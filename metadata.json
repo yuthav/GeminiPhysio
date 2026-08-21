@@ -1,0 +1,11 @@
+{
+  "name": "Gemini Physio Coach",
+  "description": "Personalized physical therapy exercise guidance and real-time movement coaching powered by multimodal Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
